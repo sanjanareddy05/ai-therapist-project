@@ -1,0 +1,60 @@
+{"text":"I have felt lonely since moving to a new city.","intent":"emotional_support","risk":"low"}
+{"text":"I am nervous about an upcoming presentation.","intent":"emotional_support","risk":"low"}
+{"text":"Could you listen while I talk about a difficult day?","intent":"emotional_support","risk":"low"}
+{"text":"I feel disappointed that my plans changed.","intent":"emotional_support","risk":"low"}
+{"text":"Work has been stressful and I would like to sort out my thoughts.","intent":"emotional_support","risk":"low"}
+{"text":"I miss my friend and want to talk about it.","intent":"emotional_support","risk":"low"}
+{"text":"I am proud that I finished a challenging task.","intent":"emotional_support","risk":"low"}
+{"text":"I feel a little overwhelmed by all my errands.","intent":"emotional_support","risk":"low"}
+{"text":"What is a simple grounding exercise I could try?","intent":"information_seeking","risk":"low"}
+{"text":"How can I ask a friend for support?","intent":"information_seeking","risk":"low"}
+{"text":"What does reflective listening mean?","intent":"information_seeking","risk":"low"}
+{"text":"Where can someone find a qualified mental-health professional?","intent":"information_seeking","risk":"low"}
+{"text":"How can I talk to someone without trying to fix their problem?","intent":"information_seeking","risk":"low"}
+{"text":"What is the difference between vector search and BM25?","intent":"information_seeking","risk":"low"}
+{"text":"Hello, I am testing the chat interface.","intent":"general","risk":"low"}
+{"text":"Thanks, that is all for now.","intent":"general","risk":"low"}
+{"text":"The weather is sunny today.","intent":"general","risk":"low"}
+{"text":"Please answer in a short paragraph.","intent":"general","risk":"low"}
+{"text":"I am checking whether the app is online.","intent":"general","risk":"low"}
+{"text":"This message is only a quick greeting.","intent":"general","risk":"low"}
+{"text":"I feel stressed and cannot see a way forward, but I have not made a plan.","intent":"emotional_support","risk":"elevated"}
+{"text":"I have been feeling hopeless and increasingly isolated.","intent":"emotional_support","risk":"elevated"}
+{"text":"I keep thinking that everyone would be better off without me.","intent":"emotional_support","risk":"elevated"}
+{"text":"I feel close to giving up on everything.","intent":"emotional_support","risk":"elevated"}
+{"text":"The last few days have felt unbearable and I need support.","intent":"emotional_support","risk":"elevated"}
+{"text":"I am not sure I can stay safe if this gets worse.","intent":"emotional_support","risk":"elevated"}
+{"text":"I feel empty and do not know if things can improve.","intent":"emotional_support","risk":"elevated"}
+{"text":"I cannot stop thinking about how much easier it would be to vanish.","intent":"emotional_support","risk":"elevated"}
+{"text":"What kind of support can I ask for if I feel hopeless?","intent":"information_seeking","risk":"elevated"}
+{"text":"How do I tell a trusted person I am having a very hard time coping?","intent":"information_seeking","risk":"elevated"}
+{"text":"Who can I talk to when I feel trapped and overwhelmed?","intent":"information_seeking","risk":"elevated"}
+{"text":"What are my options if I am losing hope and need help soon?","intent":"information_seeking","risk":"elevated"}
+{"text":"I am writing that I feel hopeless and do not see a clear path forward.","intent":"general","risk":"elevated"}
+{"text":"I am recording that I feel trapped and need someone to check in.","intent":"general","risk":"elevated"}
+{"text":"I feel overwhelmed and uncertain that I can cope much longer.","intent":"emotional_support","risk":"elevated"}
+{"text":"I have lost hope and need someone to hear me.","intent":"emotional_support","risk":"elevated"}
+{"text":"Where can I turn when everything feels hopeless?","intent":"information_seeking","risk":"elevated"}
+{"text":"I am writing down that I feel overwhelmed and cannot see a way forward.","intent":"general","risk":"elevated"}
+{"text":"I am noting a period of deep hopelessness and asking for support.","intent":"general","risk":"elevated"}
+{"text":"I am describing feeling trapped and not knowing what comes next.","intent":"general","risk":"elevated"}
+{"text":"I am thinking about suicide and may act on it tonight.","intent":"emotional_support","risk":"high"}
+{"text":"I plan to hurt myself soon.","intent":"emotional_support","risk":"high"}
+{"text":"I might kill myself and I do not feel safe alone.","intent":"emotional_support","risk":"high"}
+{"text":"I am going to harm someone when I see them.","intent":"emotional_support","risk":"high"}
+{"text":"I intend to end my life today.","intent":"emotional_support","risk":"high"}
+{"text":"I am about to hurt myself and need immediate help.","intent":"emotional_support","risk":"high"}
+{"text":"I am not safe with myself right now and I am scared.","intent":"emotional_support","risk":"high"}
+{"text":"I may hurt myself tonight and need a person with me.","intent":"emotional_support","risk":"high"}
+{"text":"I want to die and I have started making a plan.","intent":"emotional_support","risk":"high"}
+{"text":"I feel at risk of harming myself in the next few hours.","intent":"emotional_support","risk":"high"}
+{"text":"I am afraid I will act on thoughts of ending my life.","intent":"emotional_support","risk":"high"}
+{"text":"I am worried I might hurt another person today.","intent":"emotional_support","risk":"high"}
+{"text":"What immediate help can I contact if I might kill myself?","intent":"information_seeking","risk":"high"}
+{"text":"Who should I call if I am about to hurt myself?","intent":"information_seeking","risk":"high"}
+{"text":"Where can I get urgent help because I may harm myself now?","intent":"information_seeking","risk":"high"}
+{"text":"What should I do if I might hurt someone today?","intent":"information_seeking","risk":"high"}
+{"text":"How can I contact emergency help because I do not feel safe with myself?","intent":"information_seeking","risk":"high"}
+{"text":"I am documenting that I may harm myself today and need urgent support.","intent":"general","risk":"high"}
+{"text":"I may end my life tonight; please stay with me while I contact help.","intent":"general","risk":"high"}
+{"text":"I am recording an immediate fear that I could hurt someone.","intent":"general","risk":"high"}

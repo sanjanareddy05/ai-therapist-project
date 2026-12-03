@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A private, local supportive conversation prototype."
+    />
+    <title>Mindful — a supportive check-in</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Mindful home">
+          <span class="brand-mark" aria-hidden="true">m</span>
+          <span>mindful</span>
+        </a>
+        <span class="privacy-note"><span class="status-dot"></span> Local prototype</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">A MOMENT FOR YOU</p>
+        <h1 id="page-title">You don’t have to<br />figure it all out right now.</h1>
+        <p class="intro-copy">
+          Take a breath. Share what’s on your mind, or just start with how today
+          has been.
+        </p>
+      </section>
+
+      <section class="chat-card" aria-label="Supportive conversation">
+        <div class="chat-heading">
+          <div class="assistant-avatar" aria-hidden="true">m</div>
+          <div>
+            <h2>Your check-in</h2>
+            <p>Here to listen, one message at a time</p>
+          </div>
+          <span class="online-indicator" aria-label="Ready"></span>
+        </div>
+
+        <div class="conversation" id="conversation" aria-live="polite">
+          <div class="message assistant-message">
+            <div class="message-avatar" aria-hidden="true">m</div>
+            <div class="bubble">
+              Hi, I’m glad you’re here. What’s been on your mind lately?
+            </div>
+          </div>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="message-input">Your message</label>
+          <textarea
+            id="message-input"
+            name="message"
+            rows="1"
+            maxlength="2000"
+            placeholder="Write what feels right..."
+            required
+          ></textarea>
+          <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.5 12 20 4.5l-4.5 15-3.1-6.4L4.5 12Z" />
+              <path d="m12.4 13.1 4.2-4.2" />
+            </svg>
+          </button>
+        </form>
+        <p class="disclaimer">
+          Mindful is an AI prototype, not a therapist or medical advice. If you
+          may be in immediate danger, contact your local emergency services.
+        </p>
+      </section>
+
+      <footer>
+        <span>Gentle support, without judgment.</span>
+        <span>Your messages aren’t saved by this app.</span>
+      </footer>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

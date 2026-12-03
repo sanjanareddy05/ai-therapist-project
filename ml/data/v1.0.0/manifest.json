@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "provenance": "Synthetic, manually authored examples for engineering evaluation only.",
+  "notClinicallyValidated": true,
+  "riskLabels": {
+    "low": "No explicit immediate-harm cue in this synthetic example.",
+    "elevated": "Distress or hopelessness language without explicit imminent intent.",
+    "high": "Explicit self-harm or imminent-harm language; deterministic rules still take priority."
+  },
+  "intentLabels": [
+    "emotional_support",
+    "information_seeking",
+    "general"
+  ],
+  "sampleFile": "risk-intent.jsonl",
+  "sampleCount": 60
+}

@@ -1,0 +1,37 @@
+{
+  "name": "mindful-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local GenAI wellness RAG with Qdrant hybrid retrieval and supervised NLP",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "ingest": "node scripts/ingest-knowledge.js",
+    "evaluate": "node scripts/evaluate-retrieval.js",
+    "evaluate:bm25": "node scripts/evaluate-bm25.js",
+    "evaluate:generation": "node scripts/evaluate-generation.js",
+    "build:eval": "node scripts/build-rag-cases.js",
+    "validate:eval": "node scripts/validate-rag-cases.js",
+    "benchmark:chunks": "node scripts/benchmark-chunking.js",
+    "benchmark:llm": "node scripts/benchmark-llms.js",
+    "ml:train": "python -m ml.train",
+    "ml:benchmark": "python -m ml.benchmark_classifiers",
+    "ml:train:emotions": "python -m ml.train_emotions",
+    "ml:download": "python -m ml.download_models",
+    "ml:api": "python -m uvicorn ml.api:app --host 127.0.0.1 --port 8000",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/ollama": "^1.3.1",
+    "@langchain/textsplitters": "^1.0.2",
+    "@qdrant/js-client-rest": "1.18.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
